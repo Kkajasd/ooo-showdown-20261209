@@ -1,7 +1,8 @@
 # Out-of-Office One-Liner Showdown
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-bigdih-out-of-office-one-liner-showdown-a2352500)
-[![Out-of-Office One-Liner Showdown](https://img.shields.io/badge/Out--of--Office_One--Liner_Showdown-entry-green)](https://make.fun/c/u-bigdih-out-of-office-one-liner-showdown-a2352500)
+[![make.fun · u-bigdih-out-of-office-one-liner-showdown-a2352500](https://make.fun/badge/u-bigdih-out-of-office-one-liner-showdown-a2352500.svg)](https://make.fun/bounty/u-bigdih-out-of-office-one-liner-showdown-a2352500?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-out-of-office-one-liner-showdown-a2352500)
+[![rank](https://make.fun/badge/u-bigdih-out-of-office-one-liner-showdown-a2352500/Kkajasd/ooo-showdown-20261209/rank.svg)](https://make.fun/bounty/u-bigdih-out-of-office-one-liner-showdown-a2352500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-out-of-office-one-liner-showdown-a2352500)
+[![reward](https://make.fun/badge/u-bigdih-out-of-office-one-liner-showdown-a2352500/Kkajasd/ooo-showdown-20261209/reward.svg)](https://make.fun/bounty/u-bigdih-out-of-office-one-liner-showdown-a2352500?utm_source=github&utm_medium=readme&utm_campaign=u-bigdih-out-of-office-one-liner-showdown-a2352500)
 
 Entry for the [Out-of-Office One-Liner Showdown](https://make.fun/c/u-bigdih-out-of-office-one-liner-showdown-a2352500) on make.fun.
 
